@@ -26,5 +26,5 @@ There are different fields types that the survey creator can use for their input
 * Java & Spring Boot for the server side
 * PostgreSQL for the database
 
-## See the Code
+
 
